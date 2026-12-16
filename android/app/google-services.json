@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294517684585",
+    "project_id": "capulong-act1-firebase",
+    "storage_bucket": "capulong-act1-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294517684585:android:226d7d591f129c331de5f8",
+        "android_client_info": {
+          "package_name": "com.example.firebase_student_records"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJobsIKp9-QDu5wdXwY5WTHWcnpJNkT-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
